@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://soumunoconbini.github.io/combi-ni-group/sitemap.xml
